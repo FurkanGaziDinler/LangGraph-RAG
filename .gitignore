@@ -1,0 +1,6 @@
+.env
+.venv/
+.chroma/
+graph/.chroma/
+__pycache__/
+.idea/
